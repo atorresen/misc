@@ -1,0 +1,66 @@
+body {
+    font-family: "Menlo", monospace;
+    margin: 20px;
+    color: #222;
+}
+
+a {
+    color: #222;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #555
+}
+
+.title {
+    padding: 10px 40px;
+}
+
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main img {
+    margin: 20px;
+    padding: 20px;
+    height: 100%;
+    width: 100%;
+    max-width: 300px;
+    max-height: 300px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+.full {
+    background-color: #000000df;
+    color: #888;
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding-top: 40px;
+    overflow: auto;
+    z-index: 1;
+}
+
+.full * {
+    display: block;
+    margin: auto;
+    max-height: 90%;
+    max-width: 90%;
+    
+}
+
+.full p {
+    text-align: center;
+    position: fixed;
+    margin: 0 auto;
+    bottom: 20px;
+    left: 50%;
+    translate: -50%;
+}
