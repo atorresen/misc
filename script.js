@@ -62,7 +62,7 @@ let files = [
     ["824138841131745281_1.png", "ASCII stellation - sans-serif"],
     ["824138841131745281_0.png", "ASCII stellation - monospace"],
     ["824138764119162880_0.png", "ASCII stellation - drippy"],
-    ["824138734313373696_0.png", "ASCII stellation - non-mathing parentheses"],
+    ["824138734313373696_0.png", "ASCII stellation - non-matching parentheses"],
     ["823871614691295232_0.png", "big Clic"],
     ["823871601841979392_0.png", "prime-ary colors"],
     ["816595127389863936_0.png", "HELP"],
